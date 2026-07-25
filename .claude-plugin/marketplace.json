@@ -1,0 +1,27 @@
+{
+  "name": "mzyx",
+  "owner": {
+    "name": "Nikitzu"
+  },
+  "metadata": {
+    "description": "Nikitzu's Claude Code plugins — development skills and media (photo/video) editing skills. Add this marketplace once, then install either plugin or both."
+  },
+  "plugins": [
+    {
+      "name": "mzyx-skills",
+      "source": {
+        "source": "github",
+        "repo": "Nikitzu/mzyx-skills"
+      },
+      "description": "Development skill set — brainstorm → spec → plan → build → ship, plus TDD, debugging, review, simplification, and utility skills."
+    },
+    {
+      "name": "mzyx-media-skills",
+      "source": {
+        "source": "github",
+        "repo": "Nikitzu/mzyx-media-skills"
+      },
+      "description": "Photo/video editing skills — editorial craft plus the Kdenlive/melt/ffmpeg and darktable tool layers."
+    }
+  ]
+}
