@@ -4,7 +4,7 @@
     "name": "Nikitzu"
   },
   "metadata": {
-    "description": "Nikitzu's Claude Code plugins — development skills and media (photo/video) editing skills. Add this marketplace once, then install either plugin or both."
+    "description": "Nikitzu's Claude Code plugins \u2014 development skills, media (photo/video) editing skills, and presentation skills. Add this marketplace once, then install any of the plugins."
   },
   "plugins": [
     {
@@ -13,7 +13,7 @@
         "source": "github",
         "repo": "Nikitzu/mzyx-skills"
       },
-      "description": "Development skill set — brainstorm → spec → plan → build → ship, plus TDD, debugging, review, simplification, and utility skills."
+      "description": "Development skill set \u2014 brainstorm \u2192 spec \u2192 plan \u2192 build \u2192 ship, plus TDD, debugging, review, simplification, and utility skills."
     },
     {
       "name": "mzyx-media-skills",
@@ -21,7 +21,15 @@
         "source": "github",
         "repo": "Nikitzu/mzyx-media-skills"
       },
-      "description": "Photo/video editing skills — editorial craft plus the Kdenlive/melt/ffmpeg and darktable tool layers."
+      "description": "Photo/video editing skills \u2014 editorial craft plus the Kdenlive/melt/ffmpeg and darktable tool layers."
+    },
+    {
+      "name": "mzyx-presentation-skills",
+      "source": {
+        "source": "github",
+        "repo": "Nikitzu/mzyx-presentation-skills"
+      },
+      "description": "Presentation skill set \u2014 build a deck that is a real, responsive web app: live data, interactive components, click-builds, and synced presenter mode."
     }
   ]
 }

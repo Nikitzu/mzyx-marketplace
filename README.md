@@ -10,6 +10,7 @@ repo and versions independently; this repo is just the index that unifies them.
 | --- | --- | --- |
 | **mzyx-skills** | [Nikitzu/mzyx-skills](https://github.com/Nikitzu/mzyx-skills) | Development skills — brainstorm → spec → plan → build → ship, plus TDD, debugging, review, simplification, and utilities. |
 | **mzyx-media-skills** | [Nikitzu/mzyx-media-skills](https://github.com/Nikitzu/mzyx-media-skills) | Photo/video editing — editorial craft + the Kdenlive/melt/ffmpeg and darktable tool layers. |
+| **mzyx-presentation-skills** | [Nikitzu/mzyx-presentation-skills](https://github.com/Nikitzu/mzyx-presentation-skills) | Presentations — build a deck that is a real, responsive web app: live data, interactive components, click-builds, synced presenter mode. |
 
 ## Install
 
@@ -19,11 +20,12 @@ Add the marketplace once:
 /plugin marketplace add Nikitzu/mzyx-marketplace
 ```
 
-Then install either plugin, or both:
+Then install any of them:
 
 ```
 /plugin install mzyx-skills@mzyx           # development
 /plugin install mzyx-media-skills@mzyx     # photo/video
+/plugin install mzyx-presentation-skills@mzyx   # presentations
 ```
 
 Restart Claude Code afterward so the skills register.
