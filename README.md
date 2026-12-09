@@ -1,7 +1,7 @@
 # mzyx
 
 Nikitzu's Claude Code plugin marketplace. Add it once, then install whichever
-plugins you want — development, media, or both. Each plugin lives in its own
+plugins you want: development, presentation or media. Each plugin lives in its own
 repo and versions independently; this repo is just the index that unifies them.
 
 ## Plugins
