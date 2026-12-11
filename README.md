@@ -8,7 +8,7 @@ repo and versions independently; this repo is just the index that unifies them.
 
 | Plugin | Repo | What it is |
 | --- | --- | --- |
-| **mzyx-skills** | [Nikitzu/mzyx-skills](https://github.com/Nikitzu/mzyx-skills) | Development skills — brainstorm → spec → plan → build → ship, plus TDD, debugging, review, simplification, and utilities. |
+| **mzyx-skills** | [Nikitzu/mzyx-skills](https://github.com/Nikitzu/mzyx-skills) | Development skills: brainstorm, spec, plan, build and ship, with test-driven development, root-cause debugging, UI design and pull request review. |
 | **mzyx-media-skills** | [Nikitzu/mzyx-media-skills](https://github.com/Nikitzu/mzyx-media-skills) | Photo/video editing — editorial craft + the Kdenlive/melt/ffmpeg and darktable tool layers. |
 | **mzyx-presentation-skills** | [Nikitzu/mzyx-presentation-skills](https://github.com/Nikitzu/mzyx-presentation-skills) | Presentations — build a deck that is a real, responsive web app: live data, interactive components, click-builds, synced presenter mode. |
 
